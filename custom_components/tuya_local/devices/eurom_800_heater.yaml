@@ -1,4 +1,8 @@
 name: Heater
+products:
+  - id: wlAXJ1H2Mh7Qrs0I
+    manufacturer: Eurom
+    model: IR panel
 # products: Eurom Mon Soleil
 entities:
   - entity: climate
@@ -16,6 +20,7 @@ entities:
         type: integer
         name: temperature
         unit: C
+        optional: true
         range:
           min: 0
           max: 37
